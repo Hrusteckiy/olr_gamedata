@@ -43,7 +43,7 @@
 		<text>Эти существа, судя по всему, некогда были людьми, хотя сложно представить, какие условия могут довести человека до подобного состояния. Карлики в основном обитают в подземных коммуникациях. Обладают телекинезом. Возможно являются подвидом бюреров, только не имея плаща.</text>
 	</string>
 	<string id="enc_mutant_tushkano">
-		<text>Неизвестного вида зомби. Появляются вблизи озера Янтарь. Судя по всему, результат работы одной из лабораторий Зоны. Отличительная оссобенность - отсутствие головы.</text>
+		<text>Неизвестного вида зомби. Появляются вблизи озера Янтарь. Судя по всему, результат работы одной из лабораторий Зоны. Отличительная особенность - отсутствие головы.</text>
 	</string>
 	<string id="enc_mutant_zombie_general">
 		<text>The Brain Scorcher strips its victim of mind and reason, leaving only an empty, mindless shell. The brainless bodies then turn into zombies, following only the most basic instincts, wandering aimlessly around the Zone without weapons or clothing. Zombies are little more than sluggish walking corpses, caring only about food and sleep. They eat and drink just about anything they can get their claws on, hence they are virtually soaked in radiation and toxic waste. Usually they roam the Zone without any apparent purpose or just lie corpse-like in abandoned buildings. However, as soon as they sense the presence of a human being, they attack immediately. Experienced stalkers have learned to avoid them if they can.</text>
@@ -154,6 +154,6 @@
 		<text>Малоизученный мутант. То ли результат экспериментов, то ли результат воздействия Зоны на оставшихся людей. Имеется гипертрофированные конечности. Лицо близко к человеческому. Сутулится. Издали напоминает горбатого бродягу. Нападает на людей. Ест трупы. Сильный удар гипертрофированной рукой.</text>
 	</string>
 	<string id="enc_mutant_karlik_general">
-		<text>Искуственно выращенные низкорослые существа гуманоидного типа. Так же как и Бюреры - жители подземелий, но в отличии от них воспринимают яркий свет не так болезненно. Обладают интеллектом, общаются между собой. Пока не установлено наличие телекинетических и телепатических способностей. Собирают из мусора различные механизмы, устраивают ловушки.</text>
+		<text>Искусственно выращенные низкорослые существа гуманоидного типа. Так же как и Бюреры - жители подземелий, но в отличии от них воспринимают яркий свет не так болезненно. Обладают интеллектом, общаются между собой. Пока не установлено наличие телекинетических и телепатических способностей. Собирают из мусора различные механизмы, устраивают ловушки.</text>
 	</string>
 </string_table>

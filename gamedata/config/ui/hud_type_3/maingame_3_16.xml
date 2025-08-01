@@ -33,18 +33,18 @@
 	</static_weapon>
 
 	<static_weapon_name x="15" y="46" width="120" height="74" stretch="1" cut_words="1">
-		<text font="letterica18" a="130" text_shadow="1"/>
+		<text font="letterica16" a="130" text_shadow="1"/>
 	</static_weapon_name>
 	
 	<static_ammo x="68" y="22" width="40" height="30">
-		<text align="c" font="graffiti22" a="255" r="238" g="153" b="26" text_shadow="1">Ammo</text>
+		<text align="c" font="graffiti32" a="255" r="238" g="153" b="26" text_shadow="1">Ammo</text>
 	</static_ammo>
 
-	<static_ammo_name x="54" y="0" width="48" height="30" cut_words="1">
-		<text align="l" font="graffiti19" a="255" r="238" g="153" b="26" text_shadow="1"></text>
+	<static_ammo_name x="54" y="-1" width="48" height="30" cut_words="1">
+		<text align="l" font="graffiti16" a="255" r="238" g="153" b="26" text_shadow="1"></text>
 	</static_ammo_name>
 
-	<static_wpn_icon x="28" y="16" width="41" height="22" use_ammo="1" scale_x="0.7" scale_y="0.7"/>
+	<static_wpn_icon x="26" y="16" width="41" height="22" use_ammo="1" scale_x="0.56" scale_y="0.7"/>
 
 	<car_panel x="860" y="584" width="150" height="200"/>
 		
@@ -55,7 +55,7 @@
 
 	<icons_scroll_view  x="978" y="100" width="65" height="455" right_ident="2" always_show_scroll="0" vert_interval="15" inverse_dir="1" flip_vert="0"/>
 
-	<weapon_jammed_static x="0" y="0" width="50" height="50" stretch="1">
+	<weapon_jammed_static x="0" y="0" width="32" height="42" stretch="1">
 		<texture>ui_hud_icon_weapon</texture>
 	</weapon_jammed_static>
 

@@ -11250,7 +11250,6 @@
 			<phrase id="1">
 				<text>st_trader_info_trade_1</text>
 				<next>2</next>
-				<next>3</next>
 				<next>4</next>
 				<next>5</next>
 				<next>6</next>
@@ -11284,29 +11283,6 @@
 			<phrase id="24">
 				<text>st_trader_info_trade_24</text>
 				<action>nick.blowout_time_ret_jaba</action>
-			</phrase>
-			<phrase id="3">
-				<dont_has_info>buy_hand_zonamap</dont_has_info>
-				<text>st_trader_info_trade_3</text>
-				<next>31</next>
-			</phrase>
-			<phrase id="31">
-				<text>st_trader_info_trade_31</text>
-				<next>32</next>
-				<next>33</next>
-			</phrase>
-			<phrase id="33">
-				<text>st_trader_info_trade_33</text>
-			</phrase>
-			<phrase id="32">
-				<precondition>nick.hass_money_500</precondition>
-				<text>st_trader_info_trade_32</text>
-				<give_info>buy_hand_zonamap</give_info>
-				<action>nick.givess_money_500</action>
-				<next>34</next>
-			</phrase>
-			<phrase id="34">
-				<text>st_trader_info_trade_34</text>
 			</phrase>
 			<phrase id="4">
 				<dont_has_info>buy_elmagnbad_zonamap</dont_has_info>
@@ -15399,6 +15375,7 @@
 				<action>nick.otdaem_kalasha</action>
 				<give_info>s_kalashomvse</give_info>
 				<give_info>s_kalashomvse_good</give_info>
+				<give_info>find_aka_novic_article_disable</give_info>
 			</phrase>
 			<phrase id="2222">
 				<text>skdenb_head_3_n</text>
@@ -15416,6 +15393,7 @@
 				<text>skdenb_head_4_s</text>
 				<give_info>s_kalashomvse</give_info>
 				<give_info>s_kalashomvse_bad</give_info>
+				<give_info>find_aka_novic_article_disable</give_info>
 			</phrase>
 		</phrase_list>
 	</dialog>

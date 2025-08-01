@@ -4563,21 +4563,6 @@
 	<string id="st_trader_info_trade_24">
 		<text>Alright, the equipment is transmitting that...</text>
 	</string>
-	<string id="st_trader_info_trade_3">
-		<text>A handheld map of the Zone</text>
-	</string>
-	<string id="st_trader_info_trade_31">
-		<text>This is necessary, especially when the PDA dies, or the map in it is obscured by fog, 500 rubles.</text>
-	</string>
-	<string id="st_trader_info_trade_33">
-		<text>Some other time.</text>
-	</string>
-	<string id="st_trader_info_trade_32">
-		<text>Here's the money.</text>
-	</string>
-	<string id="st_trader_info_trade_34">
-		<text>Deal. Here's the map.</text>
-	</string>
 	<string id="st_trader_info_trade_4">
 		<text>Map of electromagnetic anomalies in poor quality</text>
 	</string>
@@ -12135,9 +12120,6 @@
 	<string id="jaba_about_esc_sleep_0">
 		<text>It's already night, I advise you not to wander around at this time. If you decide to spend the night, I have a basement next to the bunker. I don't recommend sleeping in the open field - you'll get eaten, and if you're not eaten, your colleagues won't mind playing a prank on you when they pass by.</text>
 	</string>
-	<string id="jaba_about_esc_sleep_1">
-		<text>Oh, and one more thing: the nights are cold now, so I suggest sleeping near the fire, the chance of catching a cold in our conditions is very high. Also, don't forget to keep your suit in proper condition, rags won't keep you warm.</text>
-	</string>
 	<string id="out_death_lamp_0">
 		<text>Money received - 3000.</text>
 	</string>
@@ -13024,7 +13006,7 @@
 		<text>%c[255,160,181,169]Professor:\n%c[255,245,240,218]Messer, you can come to our bunker.</text>
 	</string>
 	<string id="ahh_banki_agr">
-		<text>%c[255,160,181,169]Messer:\n%c[255,245,240,218]I think we should try a jar of cold borscht on those creatures - it should burn them without any problems.</text>
+		<text>I think we should try a jar of cold borscht on those creatures - it should burn them without any problems.</text>
 	</string>
 	<string id="enaple_pda_0">
 		<text>PDA Battery fully charged</text>

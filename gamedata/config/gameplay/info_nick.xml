@@ -2310,6 +2310,7 @@
 	</info_portion>
 	<info_portion id="agr_olr_1_done">
 		<action>nick.create_agro_case</action>
+		<article_disable>agr_olr_1_pogo_koluchki_article</article_disable>
 	</info_portion>
 	<info_portion id="goplit_agro_zdoh_nahui"/>
 	<!-- найти тайник стрелка -->
@@ -2473,9 +2474,6 @@
 	<info_portion id="vhod_gar_novice_talk_done_inf"/>
 	<info_portion id="on_lab_swithc_dok_fin_done_del_door">
 		<action>nick.on_lab_swithc_dok_fin_done_del_door</action>
-	</info_portion>
-	<info_portion id="buy_hand_zonamap">
-		<action>nick.buy_hand_zonamap_action</action>
 	</info_portion>
 	<info_portion id="buy_elmagnbad_zonamap">
 		<action>nick.buy_elmagnbads_action</action>
@@ -3179,6 +3177,9 @@
 	<info_portion id="esc_trader_about_anomalies_razradit">
 		<article>about_anomalies_razradit_article</article>
 	</info_portion>
+	<info_portion id="esc_trader_about_anomalies_razradit_disable">
+		<article_disable>about_anomalies_razradit_article</article_disable>
+	</info_portion>
 	<info_portion id="bochonok_done"/>
 	<info_portion id="bocjonok_start">
 		<article>bocjonok_start_article</article>
@@ -3188,7 +3189,9 @@
 		<action>nick.gar_nap_man3jhgyw1</action>
 		<action>nick.gar_nap_man3jhgyw2</action>
 	</info_portion>
-	<info_portion id="tips_esc_and_voyaks_done_vase"/>
+	<info_portion id="tips_esc_and_voyaks_done_vase">
+		<article_disable>esc_and_voyaks_article</article_disable>
+	</info_portion>
 	<info_portion id="tips_esc_and_voyaks_pogo_spas"/>
 	<info_portion id="tips_esc_and_voyaks_pogo"/>
 	<info_portion id="tips_esc_and_voyaks">
@@ -3211,7 +3214,9 @@
 		<article>esc_spawn_poltera_masinistadart</article>
 	</info_portion>
 	<info_portion id="esc_polter_masisint_dead"/>
-	<info_portion id="esc_polter_masisint_dead_done"/>
+	<info_portion id="esc_polter_masisint_dead_done">
+		<article_disable>esc_spawn_poltera_masinistadart</article_disable>
+	</info_portion>
 	<!-- напарник -->
 	<info_portion id="medpribor_kvest_start_find_friend">
 		<task>start_find_friend</task>
@@ -3229,8 +3234,10 @@
 	</info_portion>
 	<info_portion id="esc_polter_done"/>
 	<info_portion id="esc_naparnik_hochu_odin"/>
-	<info_portion id="esc_naparnik_hochu_odin_spawen_trup"/>
 	<info_portion id="esc_nap_task_fail"/>
+		<action>nick.del_gar_nap_dama</action>
+		<action>nick.del_gar_nap_dama0</action>
+		<action>nick.del_gar_nap_dama1</action>
 	<info_portion id="esc_nap_jab_vse"/>
 	<info_portion id="esc_novic_go_nii_pognali_gogo"/>
 	<info_portion id="esc_novic_go_nii_pognali_gogo_done"/>
@@ -3256,7 +3263,6 @@
 		<action>nick.monolit_pridi</action>
 		<action>soundtrack.pridi_gar_mon</action>
 		<action>nick.del_gar_nap_dama0</action>
-		<action>nick.del_gar_nap_hvatalka</action>
 		<article>gar_zov_mon</article>
 	</info_portion>
 	<info_portion id="gar_nap_hmm">
@@ -3317,6 +3323,9 @@
 	<info_portion id="ty_zval_chtole_done">
 		<article>find_aka_novic_article</article>
 		<action>nick.bandosy_otmetka_kalash</action>
+	</info_portion>
+	<info_portion id="find_aka_novic_article_disable">
+		<article_disable>find_aka_novic_article</article_disable>
 	</info_portion>
 	<info_portion id="s_kalashomvse">
 		<action>nick.clear_otmetka_kalash</action>
@@ -3393,22 +3402,16 @@
 		<task>esc_zam_jab</task>
 	</info_portion>
 	<info_portion id="esc_zam_jab_prisel">
-		<action>nick.device_remove_prib</action>
 	</info_portion>
 	<info_portion id="esc_zam_jab_prisel2">
-		<action>nick.device_remove_prib2</action>
 	</info_portion>
 	<info_portion id="esc_zam_jab_prisel3">
-		<action>nick.device_remove_prib3</action>
 	</info_portion>
 	<info_portion id="esc_zam_jab_prisel4">
-		<action>nick.device_remove_prib4</action>
 	</info_portion>
 	<info_portion id="esc_zam_jab_prisel5">
-		<action>nick.device_remove_prib5</action>
 	</info_portion>
 	<info_portion id="zam_jab_start_spaven_volka">
-		<action>nick.device_remove_prib6</action>
 		<action>nick.volk_sasesc</action>
 	</info_portion>
 	<info_portion id="esc_zam_jab_sdelal"/>

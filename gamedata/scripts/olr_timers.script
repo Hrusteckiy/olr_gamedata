@@ -121,3 +121,41 @@ function del_timer(name)
 		end
 	end
 end
+
+-- Дамп текущих таймеров в лог
+function dump_timers()
+    log1("\n***** ДАМП ТАЙМЕРОВ *****")
+    
+    -- Счётчики
+    local active_count = 0
+    
+    for a = 1, 9000 do
+        local timer_name = load_xvars("xt"..a, nil)
+        if timer_name then
+            active_count = active_count + 1
+            local end_time = load_xvars("xd"..a, 0)
+            local current_time = game.time()
+            local time_left = end_time - current_time
+            
+            -- Оригинальный расчёт времени (без изменений)
+            local hours = math.floor(time_left / 3600000)
+            local minutes = math.floor(time_left / 60000 - hours * 60)
+            
+            -- Красивый вывод с простыми символами
+            log1("----- Таймер #"..a.." -----")
+            log1("> Имя:     "..timer_name)
+            log1("> Часов:   "..hours)
+            log1("> Минут:   "..minutes)
+            log1("> Мсекунд: "..time_left)
+            log1("> End time: "..end_time)
+            log1("------------------")
+        end
+    end
+    
+    -- Статистика (без изменений логики)
+    log1("\nИТОГО:")
+    log1("> Активных таймеров: "..active_count)
+    log1("> Всего таймеров:   "..(xvars.timers_count or "N/A"))
+    log1("> Завершено:       "..(xvars.timers_done or "N/A"))
+    log1("*********************\n")
+end

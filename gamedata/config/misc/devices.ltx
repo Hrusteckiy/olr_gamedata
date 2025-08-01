@@ -103,9 +103,9 @@ description			= enc_equipment_devic_detect1
 radius				= 10
 radius_art			= 5
 uncharge_speed 			= 0.0000055
-buzzer_radius			= 1.5
+buzzer_radius			=  1  ;1.5
 noise					= device\detectors\geiger_noise_loop
-buzzer					= device\detectors\geiger_click1
+buzzer					= $no_sound
 
 snd_art 				= device\detectors\buzzer
 
@@ -131,29 +131,22 @@ default_to_ruck			= true						;изначально находится true - в
 
 art_class_1		= af_blood
 art_sound_1_			= device\detectors\buzzer
-art_min_freq_1		= 2
-art_max_freq_1		= 24
+art_min_freq_1		= 1
+art_max_freq_1		= 12
 
 
 
 ;описание распознаваемых детектором зон
 zone_class_1		= zone_radioactive
-zone_sound_1_		= device\detectors\geiger_1
-zone_sound_1_1		= device\detectors\geiger_1
-zone_sound_1_2		= device\detectors\geiger_2
-zone_sound_1_3		= device\detectors\geiger_3
-zone_sound_1_4		= device\detectors\geiger_4
-zone_sound_1_5		= device\detectors\geiger_5
-zone_sound_1_6		= device\detectors\geiger_6
-zone_sound_1_7		= device\detectors\geiger_6
-zone_sound_1_8		= device\detectors\geiger_6
-zone_min_freq_1		= 6
-zone_max_freq_1		= 24
+zone_sound_1_	= device\detectors\geiger_click1
+
+zone_min_freq_1		= 0.1
+zone_max_freq_1		= 8
 
 zone_class_2		= zone_gravi_zone
 zone_sound_2_		= device\detectors\DA-2_beep1
-zone_min_freq_2		= 6
-zone_max_freq_2		= 24
+zone_min_freq_2		= 0.1
+zone_max_freq_2		= 4
 
 
 [detector_advances]:identity_immunities
@@ -166,12 +159,12 @@ cform				= skeleton
 visual				= items\equipments\item_datchik2.ogf
 description			= enc_equipment_devic_detect2
 radius				= 10	;15
-buzzer_radius			= 1.5
+buzzer_radius			= 1  ;1.5
 radius_art			= 10
 uncharge_speed 			= 0.0000055
 snd_art 			= device\detectors\buzzer
 noise				= device\detectors\geiger_noise_loop
-buzzer				= device\detectors\da-2_noise1_loop
+buzzer				= $no_sound
 3d_static_scale 	= 1.5
 3d_static_rotate_x = -80
 ef_detector_type	= 1
@@ -180,26 +173,26 @@ item_amount = 0.3
 art_class_1		= af_blood
 art_sound_1_		= device\detectors\buzzer
 art_min_freq_1		= 2
-art_max_freq_1		= 24
+art_max_freq_1		= 18
 
 
 ;описание распознаваемых детектором зон
 zone_class_1		= zone_mosquito_bald
-zone_sound_1_		= device\detectors\click3
+zone_sound_1_		= device\detectors\DA-2_beep1
 zone_min_freq_1		= 0.1	;0.5
-zone_max_freq_1		= 40
+zone_max_freq_1		= 4
 
 
 zone_class_2		= zone_mincer
-zone_sound_2_		= device\detectors\click1
+zone_sound_2_		= device\detectors\DA-2_beep1
 zone_min_freq_2		= 0.1
-zone_max_freq_2		= 20
+zone_max_freq_2		= 4
 
 
 zone_class_3		= zone_gravi_zone
-zone_sound_3_		= device\detectors\click2
-zone_min_freq_3		= 0.5
-zone_max_freq_3		= 30
+zone_sound_3_		= device\detectors\DA-2_beep1
+zone_min_freq_3		= 0.1
+zone_max_freq_3		= 4
 
 
 inv_name			= st_detector2
@@ -228,12 +221,12 @@ class				= D_SIMDET
 cform				= skeleton
 visual				= items\equipments\item_datchik3.ogf
 radius				= 15
-buzzer_radius			= 1.5
+buzzer_radius			= 1  ;1.5
 radius_art			= 15
 uncharge_speed 			= 0.0000055
 snd_art 				= device\detectors\buzzer
 noise					= device\detectors\geiger_noise_loop
-buzzer					= device\detectors\da-2_alarm_loop
+buzzer					= $no_sound
 3d_static_scale 	= 1.5
 ef_detector_type	= 1
 3d_static_rotate_x = -80
@@ -248,25 +241,25 @@ item_amount = 0.4
 zone_class_1		= zone_mosquito_bald
 zone_sound_1_			= device\detectors\DA-2_beep1
 zone_min_freq_1		= 0.1	;0.5
-zone_max_freq_1		= 40
+zone_max_freq_1		= 4
 zone_map_location_1 = anomaly_zone_location
 
 zone_class_2		= zone_mincer
 zone_sound_2_			= device\detectors\DA-2_beep1
 zone_min_freq_2		= 0.1
-zone_max_freq_2		= 20
+zone_max_freq_2		= 4
 zone_map_location_2 = anomaly_zone_location
 
 zone_class_3		= zone_radioactive
 zone_sound_3_			= device\detectors\geiger_click3
-zone_min_freq_3		= 1
-zone_max_freq_3		= 20
+zone_min_freq_3		= 0.1
+zone_max_freq_3		= 8
 zone_map_location_3 = radioactive_zone_location
 
 zone_class_4		= zone_gravi_zone
 zone_sound_4_			= device\detectors\DA-2_beep1
 zone_min_freq_4		= 0.5
-zone_max_freq_4		= 30
+zone_max_freq_4		= 4
 zone_map_location_4 = anomaly_zone_location
 
 inv_name			= st_detector3
@@ -382,6 +375,7 @@ hud = wpn_detector_hud
 ;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
 
 use_hud = true
+no_end = true
 
 [wpn_detector_hud]
 
@@ -400,31 +394,6 @@ anim_eat1 = use
 
 position         	        = 0,-0.1,0.4			; position (offset) and orientation of the weapon in the hands of character
 orientation      	        = 0,6,0						; (3rd person view)
-
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-[detector_siniy_2]:detector_siniy
-$spawn	=	"food and drugs\detector_siniy_2"
-cost				= 470
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-[detector_siniy_3]:detector_siniy
-$spawn	=	"food and drugs\detector_siniy_3"
-cost				= 470
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-[detector_siniy_4]:detector_siniy
-$spawn	=	"food and drugs\detector_siniy_4"
-cost				= 470
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-[detector_siniy_5]:detector_siniy
-$spawn	=	"food and drugs\detector_siniy_5"
-cost				= 470
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-[detector_siniy_6]:detector_siniy
-$spawn	=	"food and drugs\detector_siniy_6"
-cost				= 470
 ;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
 
 
@@ -498,59 +467,6 @@ inv_grid_height			= 1
 inv_grid_x				= 10
 inv_grid_y				= 24
 
-[fake_pribor_jaba]:identity_immunities
-GroupControlSection		= spawn_group
-discovery_dependency	=
-$spawn					= "food and drugs\fake_pribor_jaba"
-cform                   = skeleton
-class					= II_ATTCH
-visual = items\equipments\item_datchik3.ogf 
-cost					= 300
-quest_item			= false
-inv_name	 = pribor_zamery 
-inv_name_short	 = pribor_zamery 
-inv_weight	 = 0.2 
-
-inv_grid_width	 = 1 ;ширина иконки 
-inv_grid_height	 = 1 ;высота иконки 
-inv_grid_x	 = 5 ;ширина по x 
-inv_grid_y	 = 14 ; высота по y 
-description				= enc_equipment_pribor_zamery 
-attach_angle_offset		= 0.000000, -1.204452, -1.262921
-attach_position_offset	= 0.081856, -0.035081, 0.011694
-attach_bone_name		= bip01_l_hand
-auto_attach				= false
-3d_static_scale = 1.5
-3d_static_rotate_x = -80
-item_amount = 0
-
-
-[fake_pribor_jaba_zameryany]:identity_immunities
-GroupControlSection		= spawn_group
-discovery_dependency	=
-$spawn					= "food and drugs\fake_pribor_jaba_zameryany"
-cform                   = skeleton
-class					= II_ATTCH
-visual = items\equipments\item_datchik3.ogf 
-cost					= 300
-quest_item			= false
-inv_name	 = pribor_zamery 
-inv_name_short	 = pribor_zamery 
-inv_weight	 = 0.2 
-
-inv_grid_width	 = 1 ;ширина иконки 
-inv_grid_height	 = 1 ;высота иконки 
-inv_grid_x	 = 5 ;ширина по x 
-inv_grid_y	 = 14 ; высота по y 
-description				= enc_equipment_pribor_zamery_zameryany
-attach_angle_offset		= 0.000000, -1.204452, -1.262921
-attach_position_offset	= 0.081856, -0.035081, 0.011694
-attach_bone_name		= bip01_l_hand
-auto_attach				= false
-3d_static_scale = 1.5
-3d_static_rotate_x = -80
-item_amount = 0
-
 [kanistra_benz]:identity_immunities 
 GroupControlSection	= spawn_group 
 discovery_dependency = 
@@ -603,58 +519,6 @@ eat_sleep		= 0
 wounds_heal_perc = 0
 eat_portions_num = 1
 
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-
-[planshet]:vodka
-$spawn 				= "food and drugs\planshet"
-inv_name			= planshet_name
-inv_name_short			= planshet_short_name
-visual				= items\devices\tablet.ogf
-description			= enc_equipment_planshet
-cost				= 250
-
-inv_grid_width		= 1
-inv_grid_height		= 1
-inv_grid_x			= 18
-inv_grid_y			= 3
-
-eat_health			= 0.0
-eat_satiety			= 0
-eat_power			= 0.0
-eat_alcohol			= 0
-eat_radiation		= 0
-wounds_heal_perc	= 0.0
-eat_portions_num	= 1
-eat_max_power		= 0.0
-water_power		= 0
-eat_sleep		= 0
-
-attach_angle_offset		= 0.000000, 0.000000, 0.000000
-attach_position_offset	= 0.087266, -0.078540, 0.052360
-attach_bone_name		= bip01_r_hand
-auto_attach				= false
-slot				= 4
-animation_slot		= 4
-
-hud = planshet_hud
-;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
-
-use_hud = true
-
-[planshet_hud]
-visual = items\devices\tablet_hud.ogf
-allow_inertion				= false
-anim_show = draw
-anim_hide = holster
-anim_idle = idle
-anim_idle_sprint = idle_sprint
-anim_idle_walk =  idle
-anim_idle_walk_slow = idle
-anim_eat = holster
-anim_eat0 = holster
-anim_eat1 = holster
-position         	        = 0,-0.1,0.3			; position (offset) and orientation of the weapon in the hands of character
-orientation      	        = 0,6,0						; (3rd person view)
 ;;//////////////////////////////////////////////////;//////////////////////////////////////////////////////
 
 [item_razradnik]:detector_siniy

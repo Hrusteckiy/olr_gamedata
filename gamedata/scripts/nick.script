@@ -3716,7 +3716,6 @@ function jaba_about_esc_sleep()
 		olr.info("jaba_about_esc_sleep_done")
 		olr.beep()
 		news_manager.send_tip(db.actor, game.translate_string("jaba_about_esc_sleep_0"), nil, "trader", 35000)
-		news_manager.send_tip(db.actor, game.translate_string("jaba_about_esc_sleep_1"), 11, "trader", 35000)
 	end
 end
 
@@ -6386,17 +6385,17 @@ function tlpmoskfight2()
 	olr_timers.st_timer("attak3", 366, "nick.kill_mosk_strahovka()")
 	local bsobj = alife():object("lvl_level12_big_container")
 	if bsobj then
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
-		alife():create_ammo("ammo_vgm93", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
+		alife():create_ammo("ammo_vog-25p", bsobj.position, bsobj.m_level_vertex_id, bsobj.m_game_vertex_id, bsobj.id, 1)
 	end
 end
 
@@ -7092,7 +7091,7 @@ function first_killer_timer_seen(id)
 				local data = pk:get()
 				local name = data.character_name
 			local pos = news_main.get_point_description(alife():level_name(game_graph():vertex(sobj.m_game_vertex_id):level_id()), vector():set(sobj.position.x,sobj.position.y,sobj.position.z))
-				news_manager.send_tip(db.actor, game.translate_string("first_killer_timer_seen_0") ..name.. game.translate_string("first_killer_timer_seen_1") ..pos.. game.translate_string("first_killer_timer_seen_2"), nil, "unknown", 39000)
+				news_manager.send_tip(db.actor, game.translate_string("first_killer_timer_seen_0") .." "..name.. game.translate_string("first_killer_timer_seen_1") ..pos.." ".. game.translate_string("first_killer_timer_seen_2"), nil, "unknown", 39000)
 		end
 	end	
 end
@@ -9060,10 +9059,6 @@ function on_lab_swithc_dok_fin_done_del_door()
 	olr_timers.st_timer("blowout_additional_timer5", 11, "olr_blowout.blowout_additional_timer5()")
 end
 
-function buy_hand_zonamap_action()
-	olr.give_item("planshet")
-end
-
 function buy_elmagnbads_action()
 	local montabl = {
 		["zone_witches_galantine"] = true,
@@ -10974,10 +10969,6 @@ function kvest_esc_5_dialog_start_spaven_glazagar_kick()
 	news_manager.send_tip(db.actor, game.translate_string("kvest_esc_5_dialog_start_spaven_glazagar_kick"), math.random(1000, 3000), "new_task", 15000, nil, "pda_news", false)	
 end
 
-function del_gar_nap_hvatalka()
-	delete_netspawn_objects("lvl2_garbage_physic_object_0041")
-end
-
 function del_gar_nap_dead_doroga_nap()
 	delete_netspawn_objects("lvl2_garbage_stalker_0043")
 end
@@ -11801,7 +11792,7 @@ function killlll_plot_mg_sms2()
 end
 
 function ahh_banki_agr()
-	news_manager.send_tip(db.actor, game.translate_string("ahh_banki_agr"), math.random(1000, 3000), "new_task", 15000, nil, "pda_objective", false)
+	olr.hud_tip("", game.translate_string("ahh_banki_agr"), 5)
 end
 
 function digger_combez_zametka()
@@ -12396,7 +12387,7 @@ function esc_kill_gulag_rats_contr()
 end
 
 function hochu_odin_precond(actor,npc)
-	return has_alife_info("digger_zdoh_nahui") and has_alife_info("neizv_novic_zdoh_nahui")
+	return has_alife_info("digger_zdoh_nahui") and (has_alife_info("neizv_novic_zdoh_nahui") or has_alife_info("esc_novic_go_nii_start_find_st_bad"))
 end
 
 function dolg_zom_quest_precond(actor,npc)
@@ -12409,7 +12400,6 @@ end
 
 function naparnik_blackened() 
 	olr.del_by_name("lvl2_garbage_physic_object_0040")
-	olr.del_by_name("lvl2_garbage_physic_object_0041")
 	olr.del_by_name("gar_zaraza_nap")
 	olr.del_by_name("gar_zaraza_nap_0000")
 	olr.del_by_name("gar_zaraza_nap_0001")
@@ -12510,7 +12500,6 @@ function otdaem_yan_oborud_quest()
 	alife():create("battery_change", jan_profesor.position, jan_profesor.m_level_vertex_id, jan_profesor.m_game_vertex_id, jan_profesor.id)
 	alife():create("battery_change_headlamp", jan_profesor.position, jan_profesor.m_level_vertex_id, jan_profesor.m_game_vertex_id, jan_profesor.id)
 	alife():create("med_injector_capsule", jan_profesor.position, jan_profesor.m_level_vertex_id, jan_profesor.m_game_vertex_id, jan_profesor.id)
-	alife():create("planshet", jan_profesor.position, jan_profesor.m_level_vertex_id, jan_profesor.m_game_vertex_id, jan_profesor.id)
 	alife():create("item_razradnik", jan_profesor.position, jan_profesor.m_level_vertex_id, jan_profesor.m_game_vertex_id, jan_profesor.id)
 end
 
@@ -12986,60 +12975,6 @@ end
 
 function give_pattys_bablo (first_speaker, second_speaker) 
 	dialogs.relocate_money(first_speaker, 2500, "in") 
-end
-
--- удаляем фейк прибор спавним норм прибор 1
-function device_remove_prib()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy")
-	end
-end
-
--- удаляем фейк прибор спавним норм прибор 2
-function device_remove_prib2()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy_2")
-	end
-end
-
--- удаляем фейк прибор спавним норм прибор 3
-function device_remove_prib3()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy_3")
-	end
-end
-
--- удаляем фейк прибор спавним норм прибор 4
-function device_remove_prib4()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy_4")
-	end
-end
-
--- удаляем фейк прибор спавним норм прибор 5
-function device_remove_prib5()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy_5")
-	end
-end
-
--- удаляем фейк прибор спавним норм прибор 6
-function device_remove_prib6()
-	local ooItem = db.actor:object("fake_pribor_jaba") 
-	if ooItem then
-		alife():release(alife():object(ooItem:id()), true)
-		amk.spawn_item_in_inv("detector_siniy_6")
-	end
 end
 
 function cit_drop_actor_inventory(actor)
@@ -14432,15 +14367,15 @@ function st_pes_go_talk1()
 end
 
 function st_pes_go_talk2()
-	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk2"), math.random(1000, 15000), "dolg", 5000, nil, "pda_objective", false)
+	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk2"), 1000, "dolg", 5000, nil, "pda_objective", false)
 end
 
 function st_pes_go_talk3()
-	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk3"), math.random(1000, 15000), "dolg", 5000, nil, "pda_objective", false)
+	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk3"), 1000, "dolg", 5000, nil, "pda_objective", false)
 end
 
 function st_pes_go_talk5()
-	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk5"), math.random(1000, 15000), "dolg", 5000, nil, "pda_objective", false)
+	news_manager.send_tip(db.actor, game.translate_string("st_pes_go_talk5"), 1000, "dolg", 5000, nil, "pda_objective", false)
 end
 
 function bar_dolg_lider_zom2()

@@ -71,14 +71,13 @@ function actor_binder:net_spawn(data)
 	if (news_main) then
 		news_main.init()
 	end
+	
 	if (amk_offline_alife) then
 		amk_offline_alife.init()
 	end
+	
 	if (amk_offline_alife) then
 		amk_offline_alife.update_npc_tables()
-	end
-	if (amk_offline_alife) then
-		  amk_offline_alife.update_trade()
 	end
 
 	if xvars.chang_lev ~= level.name() then
@@ -87,6 +86,8 @@ function actor_binder:net_spawn(data)
 	end
 		
 	olr_ruck_limit.on_netspawn()
+	
+	xvars.cur_fov = device():get_fov() -- заполняем cur_fov на момент нет-спавна актора, если вдруг дадим менять его то надо будет что-то еще придумывать
 
 	return true
 end
